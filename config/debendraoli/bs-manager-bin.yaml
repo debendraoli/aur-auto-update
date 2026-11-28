@@ -1,0 +1,7 @@
+nvchecker:
+  source: github
+  github: Zagrios/bs-manager
+  use_latest_release: true
+  prefix: v
+test: true
+oldver: 1.6.0
