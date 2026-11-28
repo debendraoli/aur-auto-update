@@ -1,0 +1,7 @@
+nvchecker:
+  source: github
+  github: srevinsaju/zap
+  use_latest_release: true
+  prefix: v
+test: true
+oldver: 2.2.1
