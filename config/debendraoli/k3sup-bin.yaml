@@ -2,5 +2,5 @@ nvchecker:
   source: github
   github: alexellis/k3sup
   use_latest_release: true
-test: false
+test: true
 oldver: 0.12.8
